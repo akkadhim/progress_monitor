@@ -16,7 +16,7 @@ A comprehensive real-time monitoring system for progress visualization from any 
 <img src="images/pcb2.png" height="100" alt="PCB Layout 2">
 <img src="images/web1.png" height="100" alt="Website 1">
 <img src="images/web2.png" height="100" alt="Website 2">
-<img src="images/web2.png" height="100" alt="Website 3">
+<img src="images/web3.png" height="100" alt="Website 3">
 </div>
 
 ## Features
@@ -47,6 +47,12 @@ A comprehensive real-time monitoring system for progress visualization from any 
 - 5V Computer Case Fan (80mm or 120mm)
 - 5V 2A Power Supply
 - Jumper wires and breadboard/PCB
+
+## 3D-Printable Enclosure
+
+You can download the STL design for the enclosure on Thingiverse:
+
+- Thingiverse: https://www.thingiverse.com/thing:7148914
 
 ## Quick Start
 
